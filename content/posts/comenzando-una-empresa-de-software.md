@@ -51,4 +51,4 @@ En conclusión: una empresa de software pequeña es una organización que se ded
 Claro, esto es una simplificación. Una empresa de software, como cualquier otra empresa, tiene mucho conocimiento, muchos trucos, mucha experiencia que debe adquirir y cultivar. No es sencillo funda una empresa próspera de software: hay muchos riesgos que hay que saber identificar y manejar. Hay metodologías técnicas y administrativas que se tienen que adquirir y refinar. El software es una ciencia-arte y para que una empresa que hace algo así es necesario que se componga de artistas-científicos que la hagan funcionar.
 
 **Luis H. Fernandez**
-**luishernan@gmail.com**[is grademiners legit]('https://sites.google.com/site/grademiners/) [buy custom paper](http://monstersessay.com/)
+**luishernan@gmail.com**

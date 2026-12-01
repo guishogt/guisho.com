@@ -63,5 +63,3 @@ Una lista de razones por las que considero que hay que buscar alternativas al ma
 - No se escriben buenos mails. Abundan los mail con subjects malos, los mails de más, los mails mal escritos, los mails que no dicen nada, o que dicen algo en mucho, etc. Que es otro tema que algún día tocaremos, cómo y porque escribir buenos mails.
 
 Pero hay un punto importante: mucha de la información sobre el proyecto sale del cliente, y el cliente USA EL EMAIL, y hacerlo utilizar otra herramienta, es prácticamente imposible. Así que la solución que se utilice DEBE usar el mail como interfase. Irónico pero cierto. Intentar que el cliente use "nuestra herramienta" es algo difícil de lograr, así que el mail debe ser utilizado, pero con un nuevo enfoque.
-writing college admission essays [writing numbers in an essay]('http://acustomessay.com/) creative writing essay examples
-[acustomessay.com](http://acustomessay.com/buy-an-essay/)
